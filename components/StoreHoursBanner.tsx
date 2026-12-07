@@ -25,12 +25,12 @@ export default function StoreHoursBanner() {
       // MONDAY - SATURDAY LOGIC
       else {
         setTodaySchedule("8:00 AM - 5:00 PM");
-        setCutoffText("We will accept orders until 1:00 PM");
+        setCutoffText("We will accept orders until 3:00 PM");
         
         if (currentTime < 8) {
           setNoticeType("closed");
-        } else if (currentTime >= 13) {
-          // Mon-Sat cut-off is exactly 1:00 PM (13:00)
+        } else if (currentTime >= 15) {
+          // Mon-Sat cut-off is exactly 3:00 PM (15:00)
           setNoticeType("cutoff");
         } else {
           setNoticeType("none");
